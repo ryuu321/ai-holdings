@@ -1,11 +1,11 @@
 {
-  "balance": 8463.747610247858,
-  "shares": 5.482339661158117,
-  "cost_basis": 2477.016462903007,
-  "last_decision": "2026-12-05T17:25:10.728936+00:00",
+  "balance": 10764.410291846787,
+  "shares": 0.0,
+  "cost_basis": 0.0,
+  "last_decision": "2026-12-12T19:58:15.312540+00:00",
   "initial_balance": 10000.0,
-  "last_updated": "2026-12-05T17:25:10.728936+00:00",
-  "trade_count": 14,
-  "total_realized_pnl": 940.7640731508645,
-  "ticker": "AMD"
+  "last_updated": "2026-12-12T19:58:15.312540+00:00",
+  "trade_count": 15,
+  "total_realized_pnl": 764.4102918467861,
+  "ticker": "BTC-USD"
 }
