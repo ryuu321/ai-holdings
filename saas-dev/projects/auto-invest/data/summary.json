@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:58:21.682260+00:00",
+  "updated_at": "2026-12-14T20:23:40.232072+00:00",
   "portfolios": {
     "LONG": {
       "balance": 9142.331125898772,
@@ -39,7 +39,7 @@
     "SHORT": {
       "balance": 5000.0,
       "initial_balance": 10000.0,
-      "last_run": "2026-12-14T03:12:23.688143+00:00",
+      "last_run": "2026-12-14T20:23:40.231748+00:00",
       "positions": {
         "bitcoin": {
           "ticker": "bitcoin",
@@ -830,8 +830,8 @@
   ],
   "stats": {
     "total_buys": 15,
-    "total_sells": 36,
-    "realized_pnl": -191.24,
-    "win_rate": 69.4
+    "total_sells": 35,
+    "realized_pnl": -205.47,
+    "win_rate": 68.6
   }
 }
