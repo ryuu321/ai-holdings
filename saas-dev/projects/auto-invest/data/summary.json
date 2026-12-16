@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:04:39.481430+00:00",
+  "updated_at": "2026-12-16T09:05:53.839475+00:00",
   "portfolios": {
     "LONG": {
       "balance": 9142.331125898772,
@@ -39,7 +39,7 @@
     "SHORT": {
       "balance": 5000.0,
       "initial_balance": 10000.0,
-      "last_run": "2026-12-15T18:14:16.981676+00:00",
+      "last_run": "2026-12-16T09:05:53.839149+00:00",
       "positions": {
         "bitcoin": {
           "ticker": "bitcoin",
