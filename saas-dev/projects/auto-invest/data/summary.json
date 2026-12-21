@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-21T08:28:12.095091+00:00",
+  "updated_at": "2026-12-21T08:31:37.220429+00:00",
   "portfolios": {
     "LONG": {
-      "balance": 9142.331125898772,
+      "balance": 9242.059880174891,
       "initial_balance": 10000.0,
-      "last_run": "2026-12-14T16:58:21.681878+00:00",
+      "last_run": "2026-12-21T08:31:37.220200+00:00",
       "positions": {
         "GOOGL": {
           "ticker": "GOOGL",
-          "shares": 1.765173179158883,
+          "shares": 1.4121385433271063,
           "buy_price": 274.96,
           "bought_at": "2026-11-30T11:12:21.664195+00:00",
-          "cost_basis": 485.35201734152645,
+          "cost_basis": 388.28161387322115,
           "peak_price": 285.39,
           "ladder_hits": [],
-          "last_dca_date": ""
+          "last_dca_date": "2026-12-21T08:31:37.218638+00:00"
         },
         "NVDA": {
           "ticker": "NVDA",
@@ -22,7 +22,7 @@
           "buy_price": 126.03,
           "bought_at": "2026-12-14T16:58:21.679324+00:00",
           "cost_basis": 481.1753224157249,
-          "peak_price": 126.03,
+          "peak_price": 141.22,
           "ladder_hits": [],
           "last_dca_date": ""
         }
@@ -133,6 +133,20 @@
     }
   },
   "recent_trades": [
+    {
+      "timestamp": "2026-12-21T08:31:37.218621+00:00",
+      "action": "SELL",
+      "coin": "GOOGL",
+      "price": 282.49,
+      "amount": 0.35303463583177663,
+      "value_usd": 99.72875427611858,
+      "balance_after": 9242.059880174891,
+      "pnl": 2.658350807813278,
+      "reasoning": "DCA週次利確: +2.7%  20%売却",
+      "confidence": 0.7,
+      "risk_level": "MEDIUM",
+      "bot_type": "LONG"
+    },
     {
       "timestamp": "2026-12-14T16:58:21.679342+00:00",
       "action": "BUY",
@@ -818,26 +832,12 @@
       "confidence": 0.86,
       "risk_level": "MEDIUM",
       "bot_type": "MACRO"
-    },
-    {
-      "timestamp": "2026-09-16T05:45:38.177556+00:00",
-      "action": "SELL",
-      "coin": "SOL-USD",
-      "price": 97.21,
-      "amount": 4.309325247743459,
-      "value_usd": 418.9095073331416,
-      "balance_after": 8685.862692598455,
-      "pnl": -29.605064451997578,
-      "reasoning": "トレーリングストップ: 高値$106.71から-8.9% (閾値-7%)",
-      "confidence": 0.9,
-      "risk_level": "LOW",
-      "bot_type": "MEDIUM"
     }
   ],
   "stats": {
     "total_buys": 15,
-    "total_sells": 35,
-    "realized_pnl": -205.47,
-    "win_rate": 68.6
+    "total_sells": 36,
+    "realized_pnl": -202.81,
+    "win_rate": 69.4
   }
 }
