@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-28T09:25:00.344408+00:00",
+  "updated_at": "2026-12-28T09:27:33.136868+00:00",
   "portfolios": {
     "LONG": {
-      "balance": 9242.059880174891,
+      "balance": 9433.085543833882,
       "initial_balance": 10000.0,
-      "last_run": "2026-12-21T08:31:37.220200+00:00",
+      "last_run": "2026-12-28T09:27:33.136742+00:00",
       "positions": {
         "GOOGL": {
           "ticker": "GOOGL",
-          "shares": 1.4121385433271063,
+          "shares": 1.129710834661685,
           "buy_price": 274.96,
           "bought_at": "2026-11-30T11:12:21.664195+00:00",
-          "cost_basis": 388.28161387322115,
-          "peak_price": 285.39,
+          "cost_basis": 310.6252910985769,
+          "peak_price": 292.91,
           "ladder_hits": [],
-          "last_dca_date": "2026-12-21T08:31:37.218638+00:00"
+          "last_dca_date": "2026-12-28T09:27:33.134297+00:00"
         },
         "NVDA": {
           "ticker": "NVDA",
-          "shares": 3.817942731220542,
+          "shares": 3.0543541849764333,
           "buy_price": 126.03,
           "bought_at": "2026-12-14T16:58:21.679324+00:00",
-          "cost_basis": 481.1753224157249,
-          "peak_price": 141.22,
+          "cost_basis": 384.9402579325799,
+          "peak_price": 141.83,
           "ladder_hits": [],
-          "last_dca_date": ""
+          "last_dca_date": "2026-12-28T09:27:33.135316+00:00"
         }
       },
       "short_positions": {}
@@ -144,6 +144,34 @@
     }
   },
   "recent_trades": [
+    {
+      "timestamp": "2026-12-28T09:27:33.135307+00:00",
+      "action": "SELL",
+      "coin": "NVDA",
+      "price": 141.83,
+      "amount": 0.7635885462441084,
+      "value_usd": 108.2997635138019,
+      "balance_after": 9433.085543833882,
+      "pnl": 12.064699030656925,
+      "reasoning": "DCA週次利確: +12.5%  20%売却",
+      "confidence": 0.7,
+      "risk_level": "MEDIUM",
+      "bot_type": "LONG"
+    },
+    {
+      "timestamp": "2026-12-28T09:27:33.134264+00:00",
+      "action": "SELL",
+      "coin": "GOOGL",
+      "price": 292.91,
+      "amount": 0.2824277086654213,
+      "value_usd": 82.72590014518855,
+      "balance_after": 9324.78578032008,
+      "pnl": 5.069577370544309,
+      "reasoning": "DCA週次利確: +6.5%  20%売却",
+      "confidence": 0.7,
+      "risk_level": "MEDIUM",
+      "bot_type": "LONG"
+    },
     {
       "timestamp": "2026-12-25T07:29:46.683023+00:00",
       "action": "BUY",
@@ -815,40 +843,12 @@
       "confidence": 0.9,
       "risk_level": "LOW",
       "bot_type": "MEDIUM"
-    },
-    {
-      "timestamp": "2026-09-21T07:43:35.024816+00:00",
-      "action": "SELL",
-      "coin": "META",
-      "price": 665.75,
-      "amount": 0.11595862339843305,
-      "value_usd": 77.1994535275068,
-      "balance_after": 9847.9546921359,
-      "pnl": 13.433806520708465,
-      "reasoning": "DCA週次利確: +21.1%  20%売却",
-      "confidence": 0.7,
-      "risk_level": "MEDIUM",
-      "bot_type": "LONG"
-    },
-    {
-      "timestamp": "2026-09-21T07:43:35.023128+00:00",
-      "action": "SELL",
-      "coin": "MSFT",
-      "price": 493.78,
-      "amount": 0.055792644389378254,
-      "value_usd": 27.549291946587193,
-      "balance_after": 9770.755238608393,
-      "pnl": 6.381562665257089,
-      "reasoning": "DCA週次利確: +30.1%  20%売却",
-      "confidence": 0.7,
-      "risk_level": "MEDIUM",
-      "bot_type": "LONG"
     }
   ],
   "stats": {
     "total_buys": 15,
-    "total_sells": 35,
-    "realized_pnl": -173.2,
-    "win_rate": 71.4
+    "total_sells": 37,
+    "realized_pnl": -156.07,
+    "win_rate": 73.0
   }
 }
